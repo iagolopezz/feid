@@ -7,7 +7,7 @@
         <link rel="stylesheet" href="style.css">
     </head>
 
-    <body>
+    <body class="home">
         <header>
             <a class="logo" href="index.html">FEID<span>.</span></a>
             <nav>
@@ -16,17 +16,36 @@
                 <a href="tienda.html">TIENDA</a>
                 <a href="biografia.html">BIOGRAFÍA</a>
             </nav>
-            <button id="carrito" aria-label="Carrito">🛒 <span id="cantidad">0</span></button>
+            <button id="carrito" aria-label="Carrito">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M1 3h4l3 13h11l2-9H6"/>
+                    <circle cx="10" cy="20" r="1"/>
+                    <circle cx="18" cy="20" r="1"/>
+                </svg>
+                <span id="cantidad" hidden>0</span>
+            </button>
         </header>
 
         <main class="hero">
-            <div>
-                <small>BIENVENIDO AL MUNDO</small>
-                <h1>FERXXO</h1>
-                <p>Descubre la música, el estilo y el universo de Feid.</p>
-                <a class="btn" href="multimedia.html">DESCÚBRELO AQUÍ ↗</a>
-            </div>
-            <img src="img/inicio.webp" alt="Feid">
+            <section>
+                <small>NUEVA ERA · 2026</small>
+                <h1 aria-label="FERXXO">
+                    <svg viewBox="0 0 762 138" aria-hidden="true" fill="currentColor" stroke="#0a0a0a" fill-rule="evenodd">
+                        <path d="M2 3H108V35H45V57H99V88H45V135H2Z"/>
+                        <path d="M113 3H227V35H155V53H214V83H155V103H228V135H113Z"/>
+                        <path d="M234 3H307C369 3 372 60 334 80L359 126 399 65 357 3H406L427 38 449 3H534L558 38 581 3H630L587 65 633 135H583L558 94 533 135H449L425 94 401 135H315L290 89H277V135H234Z
+                                 M277 34V57H304C319 57 319 34 304 34Z
+                                 M494 9L455 65 495 127 533 65Z"/>
+                        <path d="M691 1C786 1 786 137 691 137S596 1 691 1Z
+                                 M691 34C655 34 655 104 691 104S727 34 691 34Z"/>
+                    </svg>
+                </h1>
+                <div class="intro">
+                    <p>Desde Medellín pal mundo. Música, conciertos y todo lo nuevo del sonido que está cambiando la noche.</p>
+                    <a class="btn" href="multimedia.html">ESCUCHAR AHORA ↗</a>
+                </div>
+            </section>
+            <aside>EL GREEN PRINT: LA SAGA (Disc 2) - EL CLUB DE LAS 19 FLORES</aside>
         </main>
 
         <footer>

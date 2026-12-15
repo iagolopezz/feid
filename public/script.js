@@ -2,6 +2,7 @@ let carrito = JSON.parse(localStorage.getItem('carritoFeid') || '[]');
 const cantidad = document.getElementById('cantidad');
 
 function actualizarCarrito() {
+    cantidad.hidden = document.body.classList.contains("home") && carrito.length === 0;
     cantidad.textContent = carrito.length;
     localStorage.setItem('carritoFeid', JSON.stringify(carrito));
 }
